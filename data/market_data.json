@@ -1,15 +1,7 @@
 {
-  "generated_at": "2026-12-02T17:01:21.706742Z",
+  "generated_at": "2026-12-03T06:59:59.800787Z",
   "taiex": {
     "ohlc": [
-      {
-        "date": "2026-06-05",
-        "open": 45619.82,
-        "high": 45619.82,
-        "low": 44209.53,
-        "close": 45070.94,
-        "volume": 16019783711.0
-      },
       {
         "date": "2026-06-08",
         "open": 44507.49,
@@ -977,6 +969,14 @@
         "low": 40884.15,
         "close": 41252.01,
         "volume": 12388029881.0
+      },
+      {
+        "date": "2026-12-03",
+        "open": 41212.15,
+        "high": 42212.98,
+        "low": 41034.21,
+        "close": 42043.09,
+        "volume": 10093949570.0
       }
     ],
     "source": "TaiwanStockPrice",
@@ -984,42 +984,6 @@
   },
   "institutional_flow": {
     "raw_last_14d": [
-      {
-        "buy": 14251624227,
-        "date": "2026-11-18",
-        "name": "Dealer_self",
-        "sell": 8779836830
-      },
-      {
-        "buy": 0,
-        "date": "2026-11-18",
-        "name": "Foreign_Dealer_Self",
-        "sell": 0
-      },
-      {
-        "buy": 50883591688,
-        "date": "2026-11-18",
-        "name": "Dealer_Hedging",
-        "sell": 60556649167
-      },
-      {
-        "buy": 40778487727,
-        "date": "2026-11-18",
-        "name": "Investment_Trust",
-        "sell": 24166903638
-      },
-      {
-        "buy": 438758111970,
-        "date": "2026-11-18",
-        "name": "Foreign_Investor",
-        "sell": 515321787919
-      },
-      {
-        "buy": 544671815612,
-        "date": "2026-11-18",
-        "name": "total",
-        "sell": 608825177554
-      },
       {
         "buy": 6115425183,
         "date": "2026-11-19",
@@ -1057,22 +1021,10 @@
         "sell": 503891419137
       },
       {
-        "buy": 424040046335,
+        "buy": 8278917111,
         "date": "2026-11-20",
-        "name": "total",
-        "sell": 474980822030
-      },
-      {
-        "buy": 24145010475,
-        "date": "2026-11-20",
-        "name": "Investment_Trust",
-        "sell": 31492002478
-      },
-      {
-        "buy": 337268103086,
-        "date": "2026-11-20",
-        "name": "Foreign_Investor",
-        "sell": 346778646658
+        "name": "Dealer_self",
+        "sell": 13346755851
       },
       {
         "buy": 0,
@@ -1087,10 +1039,28 @@
         "sell": 83363417043
       },
       {
-        "buy": 8278917111,
+        "buy": 24145010475,
         "date": "2026-11-20",
-        "name": "Dealer_self",
-        "sell": 13346755851
+        "name": "Investment_Trust",
+        "sell": 31492002478
+      },
+      {
+        "buy": 337268103086,
+        "date": "2026-11-20",
+        "name": "Foreign_Investor",
+        "sell": 346778646658
+      },
+      {
+        "buy": 424040046335,
+        "date": "2026-11-20",
+        "name": "total",
+        "sell": 474980822030
+      },
+      {
+        "buy": 570413771708,
+        "date": "2026-11-23",
+        "name": "total",
+        "sell": 622517722451
       },
       {
         "buy": 484813745109,
@@ -1105,22 +1075,16 @@
         "sell": 31697943002
       },
       {
-        "buy": 570413771708,
+        "buy": 11049578127,
         "date": "2026-11-23",
-        "name": "total",
-        "sell": 622517722451
+        "name": "Dealer_self",
+        "sell": 13948846743
       },
       {
         "buy": 0,
         "date": "2026-11-23",
         "name": "Foreign_Dealer_Self",
         "sell": 0
-      },
-      {
-        "buy": 11049578127,
-        "date": "2026-11-23",
-        "name": "Dealer_self",
-        "sell": 13948846743
       },
       {
         "buy": 47007433056,
@@ -1171,22 +1135,16 @@
         "sell": 581487124975
       },
       {
-        "buy": 594740565059,
-        "date": "2026-11-25",
-        "name": "total",
-        "sell": 676193855447
-      },
-      {
         "buy": 71743846506,
         "date": "2026-11-25",
         "name": "Investment_Trust",
         "sell": 16709122211
       },
       {
-        "buy": 54361558811,
+        "buy": 594740565059,
         "date": "2026-11-25",
-        "name": "Dealer_Hedging",
-        "sell": 59831923239
+        "name": "total",
+        "sell": 676193855447
       },
       {
         "buy": 0,
@@ -1201,28 +1159,10 @@
         "sell": 18165685022
       },
       {
-        "buy": 9785920561,
-        "date": "2026-11-26",
-        "name": "Dealer_self",
-        "sell": 5782476440
-      },
-      {
-        "buy": 0,
-        "date": "2026-11-26",
-        "name": "Foreign_Dealer_Self",
-        "sell": 0
-      },
-      {
-        "buy": 41520349021,
-        "date": "2026-11-26",
+        "buy": 54361558811,
+        "date": "2026-11-25",
         "name": "Dealer_Hedging",
-        "sell": 32658643361
-      },
-      {
-        "buy": 45440778514,
-        "date": "2026-11-26",
-        "name": "Investment_Trust",
-        "sell": 24227701895
+        "sell": 59831923239
       },
       {
         "buy": 309465654263,
@@ -1231,28 +1171,34 @@
         "sell": 358646787888
       },
       {
+        "buy": 45440778514,
+        "date": "2026-11-26",
+        "name": "Investment_Trust",
+        "sell": 24227701895
+      },
+      {
         "buy": 406212702359,
         "date": "2026-11-26",
         "name": "total",
         "sell": 421315609584
       },
       {
-        "buy": 350624197879,
-        "date": "2026-11-27",
-        "name": "total",
-        "sell": 371926726462
+        "buy": 0,
+        "date": "2026-11-26",
+        "name": "Foreign_Dealer_Self",
+        "sell": 0
       },
       {
-        "buy": 287725324729,
-        "date": "2026-11-27",
-        "name": "Foreign_Investor",
-        "sell": 317353391369
+        "buy": 9785920561,
+        "date": "2026-11-26",
+        "name": "Dealer_self",
+        "sell": 5782476440
       },
       {
-        "buy": 35209646059,
-        "date": "2026-11-27",
-        "name": "Investment_Trust",
-        "sell": 26689029648
+        "buy": 41520349021,
+        "date": "2026-11-26",
+        "name": "Dealer_Hedging",
+        "sell": 32658643361
       },
       {
         "buy": 8189248944,
@@ -1273,16 +1219,34 @@
         "sell": 21726653146
       },
       {
-        "buy": 563395429672,
-        "date": "2026-11-30",
+        "buy": 35209646059,
+        "date": "2026-11-27",
+        "name": "Investment_Trust",
+        "sell": 26689029648
+      },
+      {
+        "buy": 287725324729,
+        "date": "2026-11-27",
         "name": "Foreign_Investor",
-        "sell": 529140798842
+        "sell": 317353391369
+      },
+      {
+        "buy": 350624197879,
+        "date": "2026-11-27",
+        "name": "total",
+        "sell": 371926726462
       },
       {
         "buy": 648799637203,
         "date": "2026-11-30",
         "name": "total",
         "sell": 595114904574
+      },
+      {
+        "buy": 563395429672,
+        "date": "2026-11-30",
+        "name": "Foreign_Investor",
+        "sell": 529140798842
       },
       {
         "buy": 46693896620,
@@ -1385,33 +1349,6 @@
   },
   "margin_balance": {
     "raw_last_14d": [
-      {
-        "TodayBalance": 9092268,
-        "YesBalance": 8986680,
-        "buy": 421112,
-        "date": "2026-11-18",
-        "name": "MarginPurchase",
-        "Return": 13397,
-        "sell": 302127
-      },
-      {
-        "TodayBalance": 193544,
-        "YesBalance": 207959,
-        "buy": 37005,
-        "date": "2026-11-18",
-        "name": "ShortSale",
-        "Return": 5830,
-        "sell": 28420
-      },
-      {
-        "TodayBalance": 508026570000,
-        "YesBalance": 508721448000,
-        "buy": 23286419000,
-        "date": "2026-11-18",
-        "name": "MarginPurchaseMoney",
-        "Return": 1647112000,
-        "sell": 22334185000
-      },
       {
         "TodayBalance": 8947619,
         "YesBalance": 9092265,
@@ -1521,15 +1458,6 @@
         "sell": 6371276000
       },
       {
-        "TodayBalance": 434137987000,
-        "YesBalance": 453505013000,
-        "buy": 23365278000,
-        "date": "2026-11-25",
-        "name": "MarginPurchaseMoney",
-        "Return": 571183000,
-        "sell": 42161121000
-      },
-      {
         "TodayBalance": 169365,
         "YesBalance": 186613,
         "buy": 29654,
@@ -1537,6 +1465,15 @@
         "name": "ShortSale",
         "Return": 4105,
         "sell": 16511
+      },
+      {
+        "TodayBalance": 434137987000,
+        "YesBalance": 453505013000,
+        "buy": 23365278000,
+        "date": "2026-11-25",
+        "name": "MarginPurchaseMoney",
+        "Return": 571183000,
+        "sell": 42161121000
       },
       {
         "TodayBalance": 9383491,
@@ -1656,15 +1593,6 @@
         "sell": 26231013000
       },
       {
-        "TodayBalance": 8626386,
-        "YesBalance": 8706207,
-        "buy": 454722,
-        "date": "2026-12-02",
-        "name": "MarginPurchase",
-        "Return": 5194,
-        "sell": 529349
-      },
-      {
         "TodayBalance": 202320,
         "YesBalance": 190624,
         "buy": 15352,
@@ -1672,6 +1600,15 @@
         "name": "ShortSale",
         "Return": 2228,
         "sell": 29276
+      },
+      {
+        "TodayBalance": 8626386,
+        "YesBalance": 8706207,
+        "buy": 454722,
+        "date": "2026-12-02",
+        "name": "MarginPurchase",
+        "Return": 5194,
+        "sell": 529349
       },
       {
         "TodayBalance": 434179602000,
@@ -1687,45 +1624,6 @@
   },
   "futures_oi": {
     "raw_last_14d": [
-      {
-        "futures_id": "TX",
-        "date": "2026-11-18",
-        "institutional_investors": "自營商",
-        "long_deal_volume": 12215,
-        "long_deal_amount": 98187776,
-        "short_deal_volume": 14701,
-        "short_deal_amount": 118239640,
-        "long_open_interest_balance_volume": 3306,
-        "long_open_interest_balance_amount": 26677551,
-        "short_open_interest_balance_volume": 4763,
-        "short_open_interest_balance_amount": 38438197
-      },
-      {
-        "futures_id": "TX",
-        "date": "2026-11-18",
-        "institutional_investors": "投信",
-        "long_deal_volume": 2599,
-        "long_deal_amount": 20989987,
-        "short_deal_volume": 252,
-        "short_deal_amount": 2030833,
-        "long_open_interest_balance_volume": 96839,
-        "long_open_interest_balance_amount": 781142110,
-        "short_open_interest_balance_volume": 3266,
-        "short_open_interest_balance_amount": 26344862
-      },
-      {
-        "futures_id": "TX",
-        "date": "2026-11-18",
-        "institutional_investors": "外資",
-        "long_deal_volume": 93106,
-        "long_deal_amount": 747520197,
-        "short_deal_volume": 95726,
-        "short_deal_amount": 768601964,
-        "long_open_interest_balance_volume": 9922,
-        "long_open_interest_balance_amount": 80035609,
-        "short_open_interest_balance_volume": 109360,
-        "short_open_interest_balance_amount": 882150511
-      },
       {
         "futures_id": "TX",
         "date": "2026-11-19",
@@ -2115,6 +2013,45 @@
         "long_open_interest_balance_amount": 59739312,
         "short_open_interest_balance_volume": 115335,
         "short_open_interest_balance_amount": 948514168
+      },
+      {
+        "futures_id": "TX",
+        "date": "2026-12-03",
+        "institutional_investors": "自營商",
+        "long_deal_volume": 3786,
+        "long_deal_amount": 31681314,
+        "short_deal_volume": 3570,
+        "short_deal_amount": 29853627,
+        "long_open_interest_balance_volume": 2402,
+        "long_open_interest_balance_amount": 20203263,
+        "short_open_interest_balance_volume": 6382,
+        "short_open_interest_balance_amount": 53660039
+      },
+      {
+        "futures_id": "TX",
+        "date": "2026-12-03",
+        "institutional_investors": "投信",
+        "long_deal_volume": 1090,
+        "long_deal_amount": 9170177,
+        "short_deal_volume": 3,
+        "short_deal_amount": 25206,
+        "long_open_interest_balance_volume": 108536,
+        "long_open_interest_balance_amount": 912182574,
+        "short_open_interest_balance_volume": 3000,
+        "short_open_interest_balance_amount": 25213200
+      },
+      {
+        "futures_id": "TX",
+        "date": "2026-12-03",
+        "institutional_investors": "外資",
+        "long_deal_volume": 55598,
+        "long_deal_amount": 462635701,
+        "short_deal_volume": 55105,
+        "short_deal_amount": 458547977,
+        "long_open_interest_balance_volume": 7650,
+        "long_open_interest_balance_amount": 64327449,
+        "short_open_interest_balance_volume": 114338,
+        "short_open_interest_balance_amount": 961005563
       }
     ],
     "error": null
@@ -2831,15 +2768,15 @@
         "high": 740.23999,
         "low": 733.44,
         "close": 739.049988,
-        "volume": 42045500.0
+        "volume": 42127600.0
       },
       {
         "date": "2026-12-02",
-        "open": 737.94,
-        "high": 741.24,
-        "low": 736.775,
-        "close": 739.125,
-        "volume": 385013.0
+        "open": 737.95001,
+        "high": 741.32001,
+        "low": 736.75,
+        "close": 738.85999,
+        "volume": 34357800.0
       }
     ],
     "error": null,
@@ -3213,11 +3150,11 @@
     "error": null
   },
   "fred": {
-    "t10y2y_bps": 19.0,
+    "t10y2y_bps": 21.0,
     "hy_oas_pct": 3.51,
     "core_pce_yoy_pct": 3.26,
     "error": null,
-    "t10y2y_date": "2026-11-30",
+    "t10y2y_date": "2026-12-02",
     "hy_oas_date": "2026-12-01",
     "hy_oas_5d_change_bps": -21.0,
     "core_pce_date": "2026-10-01"
