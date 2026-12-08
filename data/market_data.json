@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:16:35.604255Z",
+  "generated_at": "2026-12-08T18:07:57.202893Z",
   "taiex": {
     "ohlc": [
       {
@@ -976,7 +976,7 @@
         "high": 39253.95,
         "low": 38243.98,
         "close": 38976.81,
-        "volume": 8478915454.0
+        "volume": 8514500954.0
       }
     ],
     "source": "TaiwanStockPrice",
@@ -1345,10 +1345,10 @@
         "sell": 317616212029
       },
       {
-        "buy": 0,
+        "buy": 285285838104,
         "date": "2026-12-08",
-        "name": "Foreign_Dealer_Self",
-        "sell": 0
+        "name": "Foreign_Investor",
+        "sell": 310231804136
       },
       {
         "buy": 6777890067,
@@ -1363,22 +1363,22 @@
         "sell": 2089908767
       },
       {
-        "buy": 8846187082,
+        "buy": 0,
+        "date": "2026-12-08",
+        "name": "Foreign_Dealer_Self",
+        "sell": 0
+      },
+      {
+        "buy": 9213184481,
         "date": "2026-12-08",
         "name": "Investment_Trust",
-        "sell": 13900107492
+        "sell": 14296269438
       },
       {
-        "buy": 280752278008,
-        "date": "2026-12-08",
-        "name": "Foreign_Investor",
-        "sell": 305698244040
-      },
-      {
-        "buy": 299282098151,
+        "buy": 304182655646,
         "date": "2026-12-08",
         "name": "total",
-        "sell": 327465937525
+        "sell": 332395659567
       }
     ],
     "error": null
@@ -1494,6 +1494,15 @@
         "sell": 17184983000
       },
       {
+        "TodayBalance": 8711811,
+        "YesBalance": 8724916,
+        "buy": 464785,
+        "date": "2026-11-30",
+        "name": "MarginPurchase",
+        "Return": 21317,
+        "sell": 456573
+      },
+      {
         "TodayBalance": 188175,
         "YesBalance": 184790,
         "buy": 25992,
@@ -1512,22 +1521,13 @@
         "sell": 21865808000
       },
       {
-        "TodayBalance": 8711811,
-        "YesBalance": 8724916,
-        "buy": 464785,
-        "date": "2026-11-30",
-        "name": "MarginPurchase",
-        "Return": 21317,
-        "sell": 456573
-      },
-      {
-        "TodayBalance": 8706209,
-        "YesBalance": 8711806,
-        "buy": 482103,
+        "TodayBalance": 434052438000,
+        "YesBalance": 431064581000,
+        "buy": 29583350000,
         "date": "2026-12-01",
-        "name": "MarginPurchase",
-        "Return": 6929,
-        "sell": 480771
+        "name": "MarginPurchaseMoney",
+        "Return": 364480000,
+        "sell": 26231013000
       },
       {
         "TodayBalance": 190624,
@@ -1539,13 +1539,13 @@
         "sell": 24374
       },
       {
-        "TodayBalance": 434052438000,
-        "YesBalance": 431064581000,
-        "buy": 29583350000,
+        "TodayBalance": 8706209,
+        "YesBalance": 8711806,
+        "buy": 482103,
         "date": "2026-12-01",
-        "name": "MarginPurchaseMoney",
-        "Return": 364480000,
-        "sell": 26231013000
+        "name": "MarginPurchase",
+        "Return": 6929,
+        "sell": 480771
       },
       {
         "TodayBalance": 8626386,
@@ -1629,15 +1629,6 @@
         "sell": 26749543000
       },
       {
-        "TodayBalance": 201177,
-        "YesBalance": 211508,
-        "buy": 26014,
-        "date": "2026-12-07",
-        "name": "ShortSale",
-        "Return": 1434,
-        "sell": 17117
-      },
-      {
         "TodayBalance": 8470412,
         "YesBalance": 8479718,
         "buy": 354123,
@@ -1647,6 +1638,15 @@
         "sell": 357951
       },
       {
+        "TodayBalance": 201177,
+        "YesBalance": 211508,
+        "buy": 26014,
+        "date": "2026-12-07",
+        "name": "ShortSale",
+        "Return": 1434,
+        "sell": 17117
+      },
+      {
         "TodayBalance": 427640528000,
         "YesBalance": 436981938000,
         "buy": 15467587000,
@@ -1654,6 +1654,33 @@
         "name": "MarginPurchaseMoney",
         "Return": 791844000,
         "sell": 24017153000
+      },
+      {
+        "TodayBalance": 8485079,
+        "YesBalance": 8470763,
+        "buy": 211778,
+        "date": "2026-12-08",
+        "name": "MarginPurchase",
+        "Return": 13942,
+        "sell": 183520
+      },
+      {
+        "TodayBalance": 187338,
+        "YesBalance": 201177,
+        "buy": 20882,
+        "date": "2026-12-08",
+        "name": "ShortSale",
+        "Return": 10769,
+        "sell": 17812
+      },
+      {
+        "TodayBalance": 429094813000,
+        "YesBalance": 427640553000,
+        "buy": 11768676000,
+        "date": "2026-12-08",
+        "name": "MarginPurchaseMoney",
+        "Return": 672550000,
+        "sell": 9641866000
       }
     ],
     "error": null
@@ -2094,14 +2121,6 @@
   },
   "spx": {
     "ohlc": [
-      {
-        "date": "2026-07-31",
-        "open": 744.67999,
-        "high": 748.90002,
-        "low": 737.67999,
-        "close": 747.030029,
-        "volume": 62445900.0
-      },
       {
         "date": "2026-08-03",
         "open": 749.44,
@@ -2813,6 +2832,14 @@
         "low": 718.91998,
         "close": 721.14001,
         "volume": 39909100.0
+      },
+      {
+        "date": "2026-12-08",
+        "open": 722.79,
+        "high": 725.8,
+        "low": 719.37,
+        "close": 723.5,
+        "volume": 481128.0
       }
     ],
     "error": null,
@@ -2821,10 +2848,6 @@
   },
   "vix": {
     "series": [
-      {
-        "date": "2026-08-03",
-        "close": 15.86
-      },
       {
         "date": "2026-08-04",
         "close": 16.5
@@ -3159,19 +3182,19 @@
       },
       {
         "date": "2026-11-27",
-        "close": 23.81
+        "close": 23.76
       },
       {
         "date": "2026-11-30",
-        "close": 21.96
+        "close": 21.85
       },
       {
         "date": "2026-12-01",
-        "close": 19.26
+        "close": 19.08
       },
       {
         "date": "2026-12-02",
-        "close": 18.38
+        "close": 18.21
       },
       {
         "date": "2026-12-03",
@@ -3180,6 +3203,10 @@
       {
         "date": "2026-12-04",
         "close": 21.67
+      },
+      {
+        "date": "2026-12-07",
+        "close": 23.26
       }
     ],
     "source": "FRED VIXCLS",
@@ -3187,12 +3214,12 @@
   },
   "fred": {
     "t10y2y_bps": 22.0,
-    "hy_oas_pct": 3.55,
+    "hy_oas_pct": 3.63,
     "core_pce_yoy_pct": 3.26,
     "error": null,
     "t10y2y_date": "2026-12-07",
-    "hy_oas_date": "2026-12-04",
-    "hy_oas_5d_change_bps": -13.0,
+    "hy_oas_date": "2026-12-07",
+    "hy_oas_5d_change_bps": 3.0,
     "core_pce_date": "2026-10-01"
   }
 }
